@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavindu Ranganath – DevOps & Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" crossorigin href="/assets/index-BlwUdAiL.css">
+</head>
+<body>
+
+  <!-- ─── NAV ─── -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">KR<span class="dot">.</span></div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact" class="nav__cta">Hire Me</a></li>
+    </ul>
+    <button class="nav__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="home">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+    <div class="hero__orb hero__orb--3"></div>
+
+    <div class="hero__content">
+      <div class="hero__text">
+        <span class="hero__tag">DevOps · Full-Stack · Cloud</span>
+        <h1 class="hero__name">
+          Kavindu<br /><em>Ranganath</em>
+        </h1>
+        <p class="hero__sub">
+          ICT undergraduate &amp; DevOps intern building scalable infrastructure,
+          CI/CD pipelines, and full-stack web applications from Sri Lanka.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num">6<span class="stat__plus">+</span></span>
+            <span class="stat__label">Months Internship</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num">4<span class="stat__plus">+</span></span>
+            <span class="stat__label">Projects Built</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num">15<span class="stat__plus">+</span></span>
+            <span class="stat__label">Technologies</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHOTO PLACEHOLDER -->
+      <div class="hero__photo-wrap">
+        <div class="hero__photo-frame">
+          <div class="hero__photo-placeholder" id="photo-placeholder">
+            <div class="photo-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </div>
+            
+            <p class="photo-sub"><img src="/assets/1-BybIFI9j.png" alt="Kavindu Ranganath" class="hero__photo-img" /></p>
+          </div>
+          <!-- TO ADD YOUR PHOTO: Replace the div above with:
+               <img src="your-photo.jpg" alt="Kavindu Ranganath" class="hero__photo-img" />
+          -->
+        </div>
+        <div class="hero__photo-badge">
+          <span>🇱🇰</span> Sri Lanka
+        </div>
+        <div class="hero__photo-available">Available for work</div>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__label">About</div>
+      <div class="about__grid">
+        <div class="about__left">
+          <h2 class="section__title">Motivated.<br/>Builder.<br/>Problem Solver.</h2>
+        </div>
+        <div class="about__right">
+          <p class="about__para">
+            I'm an ICT undergraduate at the <strong>South Eastern University of Sri Lanka</strong>,
+            specialising in Software Systems Technology. My focus sits at the intersection of
+            DevOps practices, cloud infrastructure, and full-stack software development.
+          </p>
+          <p class="about__para">
+            Over a <strong>6-month internship at Sri Lanka Telecom</strong>, I got hands-on with
+            containerisation, CI/CD pipelines, Linux server administration, and on-prem cloud
+            infrastructure. I love automating the boring stuff and shipping reliable systems.
+          </p>
+          <div class="about__links">
+            <a href="https://linkedin.com/in/kavindu-rajapaksha" target="_blank" class="about__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/Rajapaksha99" target="_blank" class="about__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+            <a href="mailto:rmkrr99@gmail.com" class="about__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__label">Skills</div>
+      <h2 class="section__title">Tech Stack</h2>
+
+      <div class="skills__grid">
+
+        <div class="skill-card" data-delay="0">
+          <div class="skill-card__icon">⚙️</div>
+          <h3 class="skill-card__title">DevOps & Cloud</h3>
+          <div class="skill-tags">
+            <span>Terraform</span><span>Ansible</span><span>Docker</span>
+            <span>Jenkins</span><span>GitHub Actions</span><span>Proxmox</span>
+            <span>pfSense</span><span>AWS</span><span>Azure</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="100">
+          <div class="skill-card__icon">🌐</div>
+          <h3 class="skill-card__title">Programming & Web</h3>
+          <div class="skill-tags">
+            <span>MERN Stack</span><span>Python</span><span>PHP</span>
+            <span>JavaScript</span><span>HTML/CSS</span><span>Laravel</span>
+            <span>Android (Java)</span><span>Firebase</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="200">
+          <div class="skill-card__icon">🖥️</div>
+          <h3 class="skill-card__title">Administration</h3>
+          <div class="skill-tags">
+            <span>Ubuntu</span><span>Rocky Linux</span><span>Windows Admin</span>
+            <span>Shell Scripting</span><span>SSL/TLS</span><span>Reverse Proxy</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-delay="300">
+          <div class="skill-card__icon">🗄️</div>
+          <h3 class="skill-card__title">Databases & Tools</h3>
+          <div class="skill-tags">
+            <span>MySQL</span><span>MongoDB</span><span>Firebase DB</span>
+            <span>Git/GitHub</span><span>Postman</span><span>VS Code</span>
+            <span>Ollama</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ─── -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section__label">Experience</div>
+      <h2 class="section__title">Where I've Worked</h2>
+
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__date">Apr 2025 – Sep 2025</div>
+          <div class="timeline__card">
+            <div class="timeline__header">
+              <h3>DevOps Intern</h3>
+              <span class="timeline__company">Sri Lanka Telecom</span>
+            </div>
+            <ul class="timeline__list">
+              <li>Automated infrastructure provisioning using <strong>Terraform &amp; Ansible</strong></li>
+              <li>Built and managed CI/CD pipelines with <strong>Jenkins &amp; GitHub Actions</strong></li>
+              <li>Deployed and monitored full-stack, AI, and ML apps on <strong>Rocky Linux</strong> servers</li>
+              <li>Managed <strong>SSL, domains</strong>, and reverse proxy configurations</li>
+              <li>Implemented <strong>Proxmox-based cluster</strong> with 3 servers</li>
+              <li>Configured <strong>pfSense firewall</strong> for secure network traffic management</li>
+              <li>Gained strong experience in Linux server admin, on-prem &amp; cloud infrastructure</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__dot timeline__dot--edu"></div>
+          <div class="timeline__date">Oct 2021 – Present</div>
+          <div class="timeline__card">
+            <div class="timeline__header">
+              <h3>B.ICT (Hons.) – Software Systems Technology</h3>
+              <span class="timeline__company">South Eastern University of Sri Lanka</span>
+            </div>
+            <p class="timeline__desc">Specialising in software systems, full-stack development, and cloud technologies.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__dot timeline__dot--edu"></div>
+          <div class="timeline__date">2018</div>
+          <div class="timeline__card">
+            <div class="timeline__header">
+              <h3>G.C.E. Advanced Level</h3>
+              <span class="timeline__company">R/Rahula National School, Godakawela</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__label">Projects</div>
+      <h2 class="section__title">Things I've Built</h2>
+
+      <div class="projects__grid">
+
+        <div class="project-card">
+          <div class="project-card__num">01</div>
+          <div class="project-card__tags">
+            <span>MERN</span><span>Proxmox</span><span>Security</span>
+          </div>
+          <h3 class="project-card__title">Secure Server Access Management System</h3>
+          <p class="project-card__desc">
+            A MERN stack application to securely access virtual machines in a Proxmox cluster,
+            complete with an admin dashboard to monitor student progress and access logs.
+          </p>
+          <div class="project-card__footer">
+            <a href="https://github.com/Rajapaksha99" target="_blank" class="project-card__link">View on GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card project-card--accent">
+          <div class="project-card__num">02</div>
+          <div class="project-card__tags">
+            <span>MERN</span><span>E-Commerce</span><span>Full-Stack</span>
+          </div>
+          <h3 class="project-card__title">SL Shopping – E-Commerce Store</h3>
+          <p class="project-card__desc">
+            Full-featured online store with product filtering, cart management, and secure login.
+            Built end-to-end with the MERN stack for the Sri Lankan market.
+          </p>
+          <div class="project-card__footer">
+            <a href="https://github.com/Rajapaksha99" target="_blank" class="project-card__link">View on GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__num">03</div>
+          <div class="project-card__tags">
+            <span>Android</span><span>Java</span><span>Firebase</span>
+          </div>
+          <h3 class="project-card__title">QuickQuiz – Android App</h3>
+          <p class="project-card__desc">
+            Android Java application with Firebase integration, real-time quiz questions, and a live
+            scoring system. Supports multi-user sessions and instant result updates.
+          </p>
+          <div class="project-card__footer">
+            <a href="https://github.com/Rajapaksha99" target="_blank" class="project-card__link">View on GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__num">04</div>
+          <div class="project-card__tags">
+            <span>IoT</span><span>ESP32</span><span>Firebase</span>
+          </div>
+          <h3 class="project-card__title">Smart Parking System</h3>
+          <p class="project-card__desc">
+            ESP32-based IoT solution integrated with Firebase and a mobile app for automated
+            parking management, real-time slot availability, and remote monitoring.
+          </p>
+          <div class="project-card__footer">
+            <a href="https://github.com/Rajapaksha99" target="_blank" class="project-card__link">View on GitHub →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CERTIFICATIONS ─── -->
+  <section class="section certifications" id="certifications">
+    <div class="container">
+      <div class="section__label">Certifications</div>
+      <h2 class="section__title">Licenses &amp; Certs</h2>
+
+      <div class="certs__grid">
+        <div class="cert-card">
+          <div class="cert-card__icon">☁️</div>
+          <h4>AWS Academy Cloud Foundations</h4>
+          <span class="cert-card__issuer">Amazon Web Services</span>
+        </div>
+        <div class="cert-card">
+          <div class="cert-card__icon">🌐</div>
+          <h4>Cisco Networking Certifications</h4>
+          <span class="cert-card__issuer">CCNA Modules · Network Essentials</span>
+        </div>
+        <div class="cert-card">
+          <div class="cert-card__icon">📈</div>
+          <h4>Digital Marketing Foundations</h4>
+          <span class="cert-card__issuer">LinkedIn Learning</span>
+        </div>
+        <div class="cert-card">
+          <div class="cert-card__icon">💼</div>
+          <h4>Administrative Professional Foundations</h4>
+          <span class="cert-card__issuer">LinkedIn Learning</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__label">Contact</div>
+      <h2 class="section__title">Let's Work Together</h2>
+      <p class="contact__sub">
+        Open to on-site, hybrid, or remote roles. Feel free to reach out for
+        collaborations, opportunities, or just a chat about tech.
+      </p>
+
+      <div class="contact__grid">
+        <div class="contact__info">
+          <div class="contact__item">
+            <span class="contact__item-icon">📧</span>
+            <div>
+              <p class="contact__item-label">Email</p>
+              <a href="mailto:rmkrr99@gmail.com" class="contact__item-value">rmkrr99@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact__item">
+            <span class="contact__item-icon">📱</span>
+            <div>
+              <p class="contact__item-label">Phone</p>
+              <a href="tel:+94768397173" class="contact__item-value">+94 76 839 7173</a>
+            </div>
+          </div>
+          <div class="contact__item">
+            <span class="contact__item-icon">📍</span>
+            <div>
+              <p class="contact__item-label">Location</p>
+              <p class="contact__item-value">Rathnapura, Sri Lanka</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <span class="contact__item-icon">🌐</span>
+            <div>
+              <p class="contact__item-label">Languages</p>
+              <p class="contact__item-value">Sinhala (Native) · English (Professional)</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact__form" id="contact-form" novalidate>
+          <!-- 
+            ════════════════════════════════════════════════════
+            EMAILJS SETUP GUIDE (read the README section below)
+            ════════════════════════════════════════════════════
+          -->
+          <div class="form__group">
+            <label for="from_name">Your Name</label>
+            <input type="text" id="from_name" name="from_name" placeholder="John Doe" required />
+          </div>
+          <div class="form__group">
+            <label for="reply_to">Your Email</label>
+            <input type="email" id="reply_to" name="reply_to" placeholder="john@example.com" required />
+          </div>
+          <div class="form__group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Job Opportunity / Collaboration" required />
+          </div>
+          <div class="form__group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loading" style="display:none">Sending…</span>
+          </button>
+          <p class="form__notice" id="form-notice"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__logo">KR<span class="dot">.</span></span>
+        <p class="footer__copy">© 2025 Kavindu Ranganath · Built with ❤️ from Sri Lanka</p>
+        <div class="footer__socials">
+          <a href="https://linkedin.com/in/kavindu-rajapaksha" target="_blank" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://github.com/Rajapaksha99" target="_blank" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EmailJS SDK — replace with your actual SDK link after setup -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
